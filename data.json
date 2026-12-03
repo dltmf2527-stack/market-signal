@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-03T10:31:19+09:00",
-  "updatedLabel": "2026년 12월 03일 10:31 (한국시각)",
+  "updatedAt": "2026-12-04T06:08:48+09:00",
+  "updatedLabel": "2026년 12월 04일 06:08 (한국시각)",
   "fng": {
-    "score": 27.1,
-    "rating": "fear",
-    "week": 20.8,
-    "month": 36.9,
-    "stale": true
+    "score": 46.9,
+    "rating": "neutral",
+    "week": 21.3,
+    "month": 23.5
   },
   "vix": 18.38,
   "ndx": {
@@ -17,7 +16,5 @@
     "maGap": -2.74,
     "days": 300
   },
-  "errors": [
-    "공포탐욕지수 일시 오류(IncompleteRead(75215 bytes read)) — 직전 값 사용"
-  ]
+  "errors": []
 }
