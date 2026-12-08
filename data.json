@@ -1,20 +1,23 @@
 {
-  "updatedAt": "2026-12-05T20:28:24+09:00",
-  "updatedLabel": "2026년 12월 05일 20:28 (한국시각)",
+  "updatedAt": "2026-12-08T16:15:43+09:00",
+  "updatedLabel": "2026년 12월 08일 16:15 (한국시각)",
   "fng": {
     "score": 39.8,
     "rating": "fear",
     "week": 29.5,
-    "month": 34.2
+    "month": 34.2,
+    "stale": true
   },
-  "vix": 21.67,
+  "vix": 23.26,
   "ndx": {
-    "last": 26895.39,
-    "ma200": 28161.83,
+    "last": 26454.18,
+    "ma200": 28169.04,
     "high52w": 31224.69,
-    "drawdown": -13.86,
-    "maGap": -4.5,
+    "drawdown": -15.28,
+    "maGap": -6.09,
     "days": 300
   },
-  "errors": []
+  "errors": [
+    "공포탐욕지수 일시 오류(HTTP Error 522: <none>) — 직전 값 사용"
+  ]
 }
