@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T18:06:11+09:00",
-  "updatedLabel": "2026년 12월 18일 18:06 (한국시각)",
+  "updatedAt": "2026-12-19T09:52:22+09:00",
+  "updatedLabel": "2026년 12월 19일 09:52 (한국시각)",
   "fng": {
     "score": 39.8,
     "rating": "fear",
@@ -8,16 +8,16 @@
     "month": 34.2,
     "stale": true
   },
-  "vix": 20.38,
+  "vix": 17.39,
   "ndx": {
-    "last": 27406.3,
-    "ma200": 28225.84,
+    "last": 27826.76,
+    "ma200": 28239.87,
     "high52w": 31224.69,
-    "drawdown": -12.23,
-    "maGap": -2.9,
+    "drawdown": -10.88,
+    "maGap": -1.46,
     "days": 300
   },
   "errors": [
-    "공포탐욕지수 일시 오류(HTTP Error 408: Request Timeout) — 직전 값 사용"
+    "공포탐욕지수 일시 오류(HTTP Error 522: <none>) — 직전 값 사용"
   ]
 }
