@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T18:48:27+09:00",
-  "updatedLabel": "2026년 12월 22일 18:48 (한국시각)",
+  "updatedAt": "2026-12-23T10:40:11+09:00",
+  "updatedLabel": "2026년 12월 23일 10:40 (한국시각)",
   "fng": {
     "score": 39.8,
     "rating": "fear",
@@ -8,16 +8,16 @@
     "month": 34.2,
     "stale": true
   },
-  "vix": 17.0,
+  "vix": 17.35,
   "ndx": {
-    "last": 27897.92,
-    "ma200": 28256.15,
+    "last": 27528.26,
+    "ma200": 28268.95,
     "high52w": 31224.69,
-    "drawdown": -10.65,
-    "maGap": -1.27,
+    "drawdown": -11.84,
+    "maGap": -2.62,
     "days": 300
   },
   "errors": [
-    "공포탐욕지수 일시 오류(HTTP Error 500: Internal Server Error) — 직전 값 사용"
+    "공포탐욕지수 일시 오류(IncompleteRead(75689 bytes read)) — 직전 값 사용"
   ]
 }
