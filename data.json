@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2027-01-01T11:04:10+09:00",
-  "updatedLabel": "2027년 01월 01일 11:04 (한국시각)",
+  "updatedAt": "2027-01-01T19:38:12+09:00",
+  "updatedLabel": "2027년 01월 01일 19:38 (한국시각)",
   "fng": {
     "score": 40.8,
     "rating": "fear",
     "week": 52.4,
-    "month": 30.0
+    "month": 30.0,
+    "stale": true
   },
   "vix": 17.69,
   "ndx": {
@@ -16,5 +17,7 @@
     "maGap": -3.86,
     "days": 300
   },
-  "errors": []
+  "errors": [
+    "공포탐욕지수 일시 오류(HTTP Error 522: <none>) — 직전 값 사용"
+  ]
 }
